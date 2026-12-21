@@ -1,0 +1,17 @@
+# Hi, I'm an n8n & AI Automation Engineer
+
+I build **n8n workflows, AI agents, and custom API integrations** for e-commerce and SaaS teams that want to stop doing repetitive ops work by hand.
+
+Most automations break on the first weird payload or edge case, so I focus on the details that keep them running:
+- **Guardrails & Reliability:** Confidence thresholds, strict JSON schema checks, retry logic, and shared `Error Trigger` handlers.
+- **Human-in-the-Loop:** Approval gates in Telegram or Slack before anything customer-facing or irreversible fires.
+- **Clean Architecture:** Descriptive node names, color-coded sticky notes, zero hardcoded credentials, and clear setup docs.
+
+### Core Tech Stack
+- **Automation:** n8n (self-hosted Docker & Cloud), Webhooks, REST APIs (OAuth2 / Bearer)
+- **AI / LLMs:** OpenAI, Gemini, Claude, Structured Outputs, RAG, AI Agents
+- **Data & Code:** JavaScript / Python (n8n Code nodes), JSON, Google Sheets, Airtable, PostgreSQL
+- **Integrations:** Shopify, WooCommerce, Gmail, Telegram Bot API, Slack, HubSpot
+
+### Featured Workflows
+- **[`n8n-ai-support-triage`](https://github.com/xanrorad/n8n-ai-support-triage)** — Support email triage & routing engine with OpenAI structured outputs, a `0.80` confidence gate, Telegram approval before sending Gmail replies, and a shared error-logging workflow.
