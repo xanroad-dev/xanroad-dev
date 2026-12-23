@@ -11,7 +11,8 @@ Most automations break on the first weird payload or edge case, so I focus on th
 - **Automation:** n8n (self-hosted Docker & Cloud), Webhooks, REST APIs (OAuth2 / Bearer)
 - **AI / LLMs:** OpenAI, Gemini, Claude, Structured Outputs, RAG, AI Agents
 - **Data & Code:** JavaScript / Python (n8n Code nodes), JSON, Google Sheets, Airtable, PostgreSQL
-- **Integrations:** Gmail, Telegram Bot API
+- **Integrations:** Gmail, Telegram Bot API, HubSpot, Slack
 
 ### Featured Workflows
 - **[`n8n-ai-support-triage`](https://github.com/xanrorad/n8n-ai-support-triage)** — Support email triage & routing engine with OpenAI structured outputs, a `0.80` confidence gate, Telegram approval before sending Gmail replies, and a shared error-logging workflow.
+- **[`n8n-lead-qualification-crm`](https://github.com/xanrorad/n8n-lead-qualification-crm)** — Inbound B2B lead qualification pipeline using Google Gemini structured scoring, SSRF-safe homepage enrichment, HubSpot contact upsert & deal routing, Slack Block Kit alerts, and a Slack error handler.
